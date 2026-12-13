@@ -1,0 +1,9 @@
+{
+  "name": "indic-source-check",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./index.js",
+  "license": "MIT",
+  "engines": {"node": ">=22"},
+  "scripts": {"test": "node --test", "example": "node example.js"}
+}
