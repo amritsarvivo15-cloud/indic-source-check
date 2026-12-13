@@ -1,5 +1,7 @@
 # indic-source-check
 
+[NiXant Labs](https://github.com/amritsarvivo15-cloud) · JavaScript · MIT
+
 Catch wrong or stale Gita citations and unsupported quotes in AI responses.
 Node.js 22 or 24. No dependencies, API keys, model calls or scripture corpus.
 All sample responses are synthetic.
